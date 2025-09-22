@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madina & Amir's Engagement Celebration - September 26-27, 2025</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .invitation-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+            animation: sparkle 20s linear infinite;
+        }
+        
+        @keyframes sparkle {
+            0% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.1); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+        
+        .couple-names {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 2;
+        }
+        
+        .engagement-title {
+            font-size: 1.3rem;
+            color: #34495e;
+            font-weight: 300;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .ring-emoji {
+            font-size: 2rem;
+            margin: 0 10px;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .intro-text {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+        
+        .event-section {
+            margin-bottom: 35px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .event-section:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .event-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .event-details {
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+        
+        .time-highlight {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 25px;
+            display: inline-block;
+            font-weight: 500;
+            margin: 5px 0;
+        }
+        
+        .dress-code {
+            background: #e8f4fd;
+            border: 1px solid #bee5eb;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .dress-code-title {
+            font-weight: 600;
+            color: #0c5460;
+            margin-bottom: 8px;
+        }
+        
+        .important-note {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .important-note-title {
+            font-weight: 600;
+            color: #856404;
+            margin-bottom: 8px;
+        }
+        
+        .divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #667eea, transparent);
+            margin: 30px 0;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .info-card {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 20px;
+            border-top: 4px solid #667eea;
+        }
+        
+        .info-card-title {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .rsvp-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            margin: 40px -30px -40px -30px;
+            text-align: center;
+        }
+        
+        .rsvp-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .rsvp-button {
+            background: white;
+            color: #667eea;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .rsvp-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+        
+        .love-signature {
+            text-align: center;
+            margin-top: 30px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            color: white;
+        }
+        
+        .emoji {
+            font-size: 1.2em;
+        }
+        
+        @media (max-width: 768px) {
+            .couple-names {
+                font-size: 2.5rem;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .rsvp-section {
+                margin: 40px -20px -30px -20px;
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invitation-container">
+        <div class="header">
+            <h1 class="couple-names">Madina <span class="ring-emoji">💍</span> Amir</h1>
+            <p class="engagement-title">✨ Engagement Celebration ✨</p>
+        </div>
+        
+        <div class="content">
+            <p class="intro-text">
+                It's official — you're ALL coming! 🎉 (no take-backs)<br>
+                Here's the final plan for our Antalya adventure:
+            </p>
+            
+            <div class="event-section">
+                <h2 class="event-title">🚤 Friday, 26th September – Icebreaker Boat Party</h2>
+                
+                <div class="event-details">
+                    <div class="time-highlight">⏰ 12:00 PM: Be ready & looking fabulous!</div>
+                    <p>We'll fuel up with a bite at one of the resort's restaurants before setting sail 🍴</p>
+                    
+                    <div class="time-highlight">🚤 2:00 PM – 8:00 PM: BOAT PARTY TIME!</div>
+                    <p>The boat comes straight to Bosphorus Sorgun Resort 🙌 We've got the WHOLE boat to ourselves for 6 hours of pure vibes:</p>
+                    
+                    <ul style="margin: 15px 0; padding-left: 20px;">
+                        <li>🎶 Music pumping (deck dancing = mandatory 💃🕺)</li>
+                        <li>🍹 Cocktails flowing</li>
+                        <li>🍴 Food onboard with delicious dishes sorted</li>
+                        <li>🌊 Swimming, jumping, splashing — bring your wild side</li>
+                    </ul>
+                    
+                    <p><strong>💡 Party motto:</strong> "Dance hard, laugh loud, sip smart!" 🤣🍸<br>
+                    <em>(Translation: drink responsibly fam… we love you too much 💕)</em></p>
+                </div>
+                
+                <div class="dress-code">
+                    <div class="dress-code-title">👗 Dress Code: Fancy Dress Party</div>
+                    <p>Go bold, creative, sparkly, outrageous — shock us (in a good way) ✨🤩<br>
+                    <strong>Just one rule:</strong> please avoid green & white (unless you're cosplaying as Colgate 🪥)<br>
+                    <strong>Gentlemen:</strong> Smart Casual (shirts, smiles & swagger 😎)</p>
+                </div>
+                
+                <div class="dress-code">
+                    <div class="dress-code-title">👙 What to Bring for Swimming & Jumping:</div>
+                    <p>Swimsuit 👙, towel 🏖️, sunnies 🕶️, flip-flops 🩴, sunscreen ☀️</p>
+                </div>
+                
+                <div class="important-note">
+                    <div class="important-note-title">🍾 One Small Request:</div>
+                    <p>We've arranged food onboard 🍴 but decided not to commit to the yacht's alcohol package. The quality isn't great locally ❌ and we don't want anyone getting sick or battling mega-hangovers! 🤕</p>
+                    <p><strong>Please grab a bottle of liquor from duty free at the airport ✈️🥃</strong><br>
+                    Duty free = high quality, safe, and enjoyable. With a little teamwork, everyone's glass stays happy & classy 🥂✨</p>
+                </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <div class="event-section">
+                <h2 class="event-title">🌊 Saturday, 27th September – Engagement Celebration</h2>
+                
+                <div class="event-details">
+                    <div class="time-highlight">🕒 3:00 PM: Be ready at the resort</div>
+                    <p>We'll hop on our private bus together 🚌💨 and make a quick pit stop at the mosque 🕌 where our Nikkah will be performed by a local imam 💕📜✨</p>
+                    
+                    <p><strong>Anyone who wishes to join us inside is welcome for a short prayer 🙏</strong><br>
+                    If you'd prefer not to follow this part, no worries at all — you can meet us directly at the beachside venue for 5:00 PM</p>
+                    
+                    <div class="time-highlight">🌅 5:00 PM: The beachside engagement celebration begins ✨</div>
+                </div>
+                
+                <div class="dress-code">
+                    <div class="dress-code-title">👗 Dress Code: Summer Formal</div>
+                    <p>Elegant yet comfy. Remember: sand + stilettos = tragedy 👠➡️🏖️</p>
+                </div>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3 class="info-card-title">🏨 Stay</h3>
+                    <p>All of us are staying at <strong>Bosphorus Sorgun Resort</strong> 🙌</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3 class="info-card-title">🎁 Gifts</h3>
+                    <p><strong>Your presence is our greatest gift 💕</strong><br>Nothing else needed!</p>
+                </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <p style="text-align: center; font-size: 1.1rem; color: #7f8c8d; margin: 30px 0;">
+                We're beyond excited: 6 hours of cocktails, food & music on a private boat 🚤🍹🎶, a meaningful Nikkah 🕌💕, a party bus adventure 🚌💨, and a magical beachside celebration 🌅✨<br><br>
+                <strong>With the best people in the world, it's going to be LEGENDARY 🥳🔥</strong>
+            </p>
+        </div>
+        
+        <div class="rsvp-section">
+            <h2 class="rsvp-title">Please Confirm Your Attendance</h2>
+            <p style="margin-bottom: 25px;">We need to finalize numbers for the boat and celebration!</p>
+            
+            <a href="mailto:madina.amir.engagement@gmail.com?subject=RSVP - YES I'm Coming!&body=Hello! I'm so excited to celebrate with you both! Here are my details:%0D%0A%0D%0AName(s):%0D%0ANumber attending:%0D%0ASpecial dietary requirements:%0D%0AAny questions:%0D%0A%0D%0ACan't wait! 💕" class="rsvp-button">✅ YES - I'm Coming!</a>
+            
+            <a href="mailto:madina.amir.engagement@gmail.com?subject=RSVP - Sorry I Can't Make It&body=Hello! Unfortunately I won't be able to make it to your engagement celebration. I'm so sorry to miss it but I'll be thinking of you both! 💕%0D%0A%0D%0AName:" class="rsvp-button">❌ Sorry - Can't Make It</a>
+            
+            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.9;">
+                <strong>RSVP Deadline: September 20th</strong><br>
+                Questions? Call/text us directly!
+            </p>
+            
+            <div class="love-signature">
+                With love,<br>
+                Madina & Amir 💕
+            </div>
+        </div>
+    </div>
+</body>
+</html>
